@@ -1,4 +1,6 @@
 # Table of Contents
 
 * Basics
-* * Test
+* * [Getting Started] [gettingstarted]
+
+[gettingstarted]: https://github.com/xMistiKmaNx/Python/wiki/Intro-and-Getting-Started
