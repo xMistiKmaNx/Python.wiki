@@ -1,3 +1,4 @@
-Test 1
+# Table of Contents
 
-Test 2
+* Basics
+* * Test
