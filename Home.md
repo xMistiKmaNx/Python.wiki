@@ -1,1 +1,1 @@
-Use 9ages on right
+Use pages on right
